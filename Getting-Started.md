@@ -5,12 +5,11 @@
 ### Option 1: Download Release
 
 1. Download [ClipStash.app.zip](https://github.com/kiku-jw/ClipStash/releases/latest/download/ClipStash.app.zip)
-2. Extract and move to `/Applications`
-3. **First launch** (app is open-source but not Apple-notarized):
-   - **Right-click** the app → **Open** → Click **Open** in dialog
-   - Or in Terminal: `xattr -cr /Applications/ClipStash.app`
+2. Extract the zip
+3. **Run in Terminal:** `xattr -cr ~/Downloads/ClipStash.app`
+4. Move to `/Applications` and launch
 
-> **Why this step?** macOS Gatekeeper blocks apps not signed with Apple Developer ID ($99/year). ClipStash is open-source and safe — you can verify the code yourself.
+> **Why xattr?** macOS Gatekeeper blocks apps not signed with Apple Developer ID ($99/year). The `xattr` command removes the quarantine flag. ClipStash is open-source — [verify the code](https://github.com/kiku-jw/ClipStash).
 
 ### Option 2: Build from Source
 
