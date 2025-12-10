@@ -4,19 +4,26 @@
   <strong>🗒️ Lightweight, privacy-first clipboard history manager for macOS</strong>
 </p>
 
+<p align="center">
+  <a href="https://apps.apple.com/app/clipstash-pro/id6756281955"><img src="https://img.shields.io/badge/App_Store-0D96F6?style=flat&logo=app-store&logoColor=white" alt="App Store"></a>
+  <a href="https://www.producthunt.com/products/clipstash-macos-privacyfirst-clipboard"><img src="https://img.shields.io/badge/Product_Hunt-DA552F?style=flat&logo=producthunt&logoColor=white" alt="Product Hunt"></a>
+</p>
+
 ## The Only Clipboard Manager with NotebookLM Export
 
 ClipStash is the **only open-source clipboard manager** that exports directly to Google NotebookLM with auto-splitting for the 180KB source limit.
 
-### Why Choose ClipStash?
+---
 
-| What We Do Better | How |
-|-------------------|-----|
-| **NotebookLM Export** | Unique feature — auto-splits to ~180KB files |
-| **Verifiable Privacy** | Sandboxed + open-source = you can verify no network access |
-| **Password Detection** | Detects both Concealed AND Transient flags |
-| **App-Filtered Export** | Export only clips from specific applications |
-| **Native Performance** | Pure SwiftUI, <60MB RAM, <0.5% CPU |
+## Download
+
+### App Store (Recommended)
+
+[Download on the App Store](https://apps.apple.com/app/clipstash-pro/id6756281955)
+
+### Direct Download
+
+[Download ClipStash.app.zip](https://github.com/kiku-jw/ClipStash/releases/latest/download/ClipStash.app.zip)
 
 ---
 
@@ -25,6 +32,7 @@ ClipStash is the **only open-source clipboard manager** that exports directly to
 - **[Getting Started](Getting-Started)** — Installation and first steps
 - **[Configuration](Configuration)** — All settings explained
 - **[Privacy & Security](Privacy-and-Security)** — How your data stays private
+- **[Comparison](Comparison)** — vs Maccy, CopyQ, PasteBar
 - **[FAQ](FAQ)** — Common questions answered
 - **[Troubleshooting](Troubleshooting)** — Fix common issues
 
@@ -32,7 +40,7 @@ ClipStash is the **only open-source clipboard manager** that exports directly to
 
 ## Key Features
 
-- 🔒 **Zero Network Access** — Sandbox enforced, literally cannot connect to internet
+- 🔒 **Zero Network Access** — Sandbox enforced, literally cannot connect
 - ⚡ **Lightning Search** — SQLite FTS5 full-text search
 - 📤 **NotebookLM Export** — Auto-split Markdown for AI notebooks (unique!)
 - 🔐 **Password-Aware** — Auto-skips 1Password, Bitwarden, etc.
@@ -41,23 +49,9 @@ ClipStash is the **only open-source clipboard manager** that exports directly to
 
 ---
 
-## Requirements
+## Links
 
-- macOS 14.0 (Sonoma) or later
-- ~50 MB disk space
-
----
-
-## Download
-
-[⬇️ **Download Latest Release**](https://github.com/kiku-jw/ClipStash/releases/latest/download/ClipStash.app.zip)
-
----
-
-## Comparison with Alternatives
-
-**vs Maccy**: ClipStash has NotebookLM export and app-filtered export  
-**vs CopyQ**: ClipStash is native (no Qt), sandboxed, and simpler  
-**vs PasteBar**: ClipStash is lighter, sandboxed, with NotebookLM focus
-
-[See full comparison →](https://github.com/kiku-jw/ClipStash#comparison-with-alternatives)
+- [App Store](https://apps.apple.com/app/clipstash-pro/id6756281955)
+- [Product Hunt](https://www.producthunt.com/products/clipstash-macos-privacyfirst-clipboard)
+- [GitHub](https://github.com/kiku-jw/ClipStash)
+- [Website](https://kiku-jw.github.io/ClipStash)
